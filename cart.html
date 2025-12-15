@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trendify ecommerce website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .spinner {
+          margin: auto;
+          width: 40px;
+          height: 40px;
+          border: 5px solid #ccc;
+          border-top: 5px solid #28a745;
+          border-radius: 50%;
+          animation: spin 1s linear infinite;
+        }
+      
+        @keyframes spin {
+          0% { transform: rotate(0deg); }
+          100% { transform: rotate(360deg); }
+        }
+    </style>
+    
+ 
+</head>
+<body>
+    <section id="header">
+        <a href="#"><img src="images/Trendify_Logo.webp" class="logo" height="150" alt=""></a>
+
+        <div>
+            <ul id="navbar">
+                <li><a  href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a  href="about.html">About</a></li>
+                <li><a  href="contact.html">Contact</a></li>
+                <li id="lg-bag"><a class="active" href="cart.html"><i class="fa fa-shopping-cart" aria-hidden="true"></i></a></li>
+                <a href="#" id="close"><i class="far fa-times"></i></a>
+            </ul>
+        </div>
+        <div id="mobile">
+            <a href="cart.html"><i class="fa fa-shopping-bag" aria-hidden="true"></i></a>
+            <i id="bar" class="fas fa-outdent"></i>   
+        </div>
+    </section>
+
+    <section id="page-header" class="about-header">
+
+        <h2>#Talk to us, Trendsetter </h2>
+
+        <p>Whether it’s compliment, concerns, or collabs—we’re all ears</p>
+    </section> 
+
+    <section id="cart" class="section-p1">
+        <table width="100%">
+            <thead>
+                <tr>
+                    <th>Remove</th>
+                    <th>Image</th>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><a href="#"><i class="far fa-times-circle"></i></a></td>
+                    <td><img src="images/products/f3.avif" alt=""></td>
+                    <td>Crop Tops</td>
+                    <td><input type="number" value="1"></td>
+                    <td>Rs.850</td>
+                </tr><tr>
+                    <td><a href="#"><i class="far fa-times-circle"></i></a></td>
+                    <td><img src="images/products/f1.avif" alt=""></td>
+                    <td>Floral Tops</td>
+                    <td><input type="number" value="1"></td>
+                    <td>Rs.1200</td>
+                </tr>
+                <tr>
+                    <td><a href="#"><i class="far fa-times-circle"></i></a></td>
+                    <td><img src="images/products/f4.avif" alt=""></td>
+                    <td>Summer cool</td>
+                    <td><input type="number" value="1"></td>
+                    <td>Rs.950</td>
+                </tr>
+
+            </tbody>
+        </table>
+    </section>
+
+    <section id="cart-add" class="section-p1">
+        <div id="coupon">
+            <h3>Apply Coupon</h3>
+            <div>
+                <input type="text" placeholder="Enter Coupon Code">
+                <button class="normal">Apply</button>
+            </div>
+        </div>
+        <div id="subtotal">
+            <h3>Cart Totals</h3>
+            <table>
+                <tr>
+                    <td>Cart subtotal</td>
+                    <td>Rs.3200</td>
+                </tr>
+                <tr>
+                    <td>Shipping</td>
+                    <td>Rs.0</td>
+                </tr>
+                <tr>
+                    <td><strong>Total</strong></td>
+                    <td><strong>Rs.3200</strong></td>
+                </tr>
+            </table>
+            <button class="normal" id="proceedToPay">Proceed to Pay</button>
+            <div id="loadingContainer" style="display: none; margin-top: 20px; text-align: center;">
+                <div class="spinner"></div>
+                <p style="font-weight: bold; color: green; margin-top: 10px;">⏳ Processing your request... Please wait.</p>
+            </div>
+            
+    
+        </div>
+
+    </section>
+
+
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="images/Trendify_Logo.webp" height="123" alt="">
+            <h4>Contact</h4>
+            <p><strong>Address:</strong> F02 Yermarus Camp,Raichur Karnatka</p>
+            <p><strong>Phone:</strong> +91 666-484-9900</p>
+            <p><strong>Hours:</strong> 10:00-18:00 Mon-Fri</p>
+            <div class="follow">
+                <h4>Follow us on-</h4>
+                <div class="icon">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About  us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Condition</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <div class="col">
+            <h4>Account</h4>
+            <a href="#">My Account</a>
+            <a href="#">View Cart</a>
+            <a href="#">My Orders</a>
+            <a href="#">Track My Order</a>
+            <a href="#">Wishlist</a>
+            <a href="#">Help</a>
+        </div>
+        <div class="col Payment">
+            <p>Secured Payment Gateways</p>
+            <img src="images/pay.png" alt="">
+        </div>
+        <div class="copyright">
+            <p>Copyright &copy; |All Rights Reserved</p>
+        </div>
+    </footer>
+
+
+   
+    
+    
+
+    <script>
+        document.getElementById("proceedToPay").addEventListener("click", function () {
+          const button = document.getElementById("proceedToPay");
+          const loadingContainer = document.getElementById("loadingContainer");
+      
+          // Hide button and show spinner/message
+          button.style.display = "none";
+          loadingContainer.style.display = "block";
+      
+          // Redirect after 5 seconds
+          setTimeout(() => {
+            window.location.href = "payment.html"; // Replace with your real payment page
+          }, 5000);
+        });
+    </script>
+<script src="script.js"></script>
+
+
+
+
+    
+      
+</body>
+</html>
+
+

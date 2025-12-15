@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product List</title>
+  <style>
+    .product {
+      border: 1px solid #ccc;
+      padding: 10px;
+      margin-bottom: 10px;
+      width: 200px;
+    }
+    .cart {
+      margin-top: 20px;
+      border: 2px dashed #888;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="product-list"></div>
+
+  <div class="cart">
+    <h3>Shopping Cart</h3>
+    <ul id="cart-items"></ul>
+  </div>
+
+  <script>
+    // Example products
+    const products = [
+      { id: 1, name: 'T-Shirt', price: 20 },
+      { id: 2, name: 'Sneakers', price: 50 },
+      { id: 3, name: 'Watch', price: 80 }
+    ];
+
+    const cart = [];
+
+    const productList = document.getElementById('product-list');
+    const cartItems = document.getElementById('cart-items');
+
+    // Display products
+    products.forEach(product => {
+      const productDiv = document.createElement('div');
+      productDiv.className = 'product';
+      productDiv.innerHTML = `
+        <h4>${product.name}</h4>
+        <p>Price: $${product.price}</p>
+        <button onclick="addToCart(${product.id})">Add to Cart</button>
+      `;
+      productList.appendChild(productDiv);
+    });
+
+    // Add to cart function
+    function addToCart(productId) {
+      const product = products.find(p => p.id === productId);
+      cart.push(product);
+      updateCartDisplay();
+    }
+
+    // Update cart UI
+    function updateCartDisplay() {
+      cartItems.innerHTML = '';
+      cart.forEach(item => {
+        const li = document.createElement('li');
+        li.textContent = `${item.name} - $${item.price}`;
+        cartItems.appendChild(li);
+      });
+    }
+  </script>
+
+</body>
+</html>
